@@ -22,7 +22,7 @@
         <div class="io input" v-if="readyState === 'ready'">
                 <h2>Submit DOIs</h2>
                 <md-field :class="{'md-invalid': doisList.length > 500}">
-                    <label for="dois-textarea">Paste DOIs here, one per line</label>
+                    <label for="dois-textarea">Paste DOIs here, one per line (10.xxxx/... or https://doi.org/10.xxxx/...)</label>
                     <md-textarea 
                         id="dois-textarea" 
                         v-model="dois"
@@ -81,10 +81,10 @@
                     <md-button @click="toggleErrors" class="md-accent">Hide DOIs</md-button>
                 </div>
                 
-                <p class="download-instructions">
+                <p class="download-instructions" v-if="results.success > 0">
                     Download your results in CSV or JSON format:
                 </p>
-                <div class="download-buttons">
+                <div class="download-buttons" v-if="results.success > 0">
                     <md-button @click="downloadCsvFile" class="md-primary md-raised download-btn">
                         Download CSV
                     </md-button>
@@ -104,7 +104,7 @@
                 </p>
                 <p>
                     Please try again with fewer DOIs or ensure your DOIs are valid. If the problem persists, contact us at 
-                    <a href="mailto:support@unpaywall.org">support@unpaywall.org</a>.
+                    <a href="mailto:support@openalex.org">support@openalex.org</a>.
                 </p>
         </div>
 
@@ -149,8 +149,13 @@
         },
         computed: {
             doisList() {
-                return this.dois.split("\n")
-                    .map(doi => doi.trim())
+                // DOIs contain no whitespace, so any run of it separates two DOIs
+                // (newlines, or tabs/spaces from a spreadsheet row). A doi.org link
+                // or a "doi:" prefix is reduced to the bare DOI the API expects.
+                return this.dois
+                    .replace(/\bdoi:\s+/gi, "doi:")
+                    .split(/\s+/)
+                    .map(doi => doi.replace(/^(https?:\/\/)?(dx\.)?doi\.org\//i, "").replace(/^doi:/i, ""))
                     .filter(doi => doi !== "")
             }
         },
@@ -196,7 +201,9 @@
                     })
                     
                     // The API response includes both CSV and JSONL formats
-                    if (resp.data && resp.data.csv && resp.data.jsonl) {
+                    // csv/jsonl are "" when none of the DOIs were found: that is
+                    // still a valid answer, so check the type, not truthiness
+                    if (resp.data && typeof resp.data.csv === 'string' && typeof resp.data.jsonl === 'string') {
                         // Convert the CSV and JSONL strings to array buffers for download
                         const encoder = new TextEncoder()
                         const csvBuffer = encoder.encode(resp.data.csv).buffer
@@ -324,8 +331,8 @@
                             errors: results.errors
                         };
                         
-                        // Reset the show errors state
-                        this.showErrors = false;
+                        // Show the DOIs we couldn't find straight away when none were found
+                        this.showErrors = results.success === 0 && results.errors > 0;
                         
                         // Log errors if present
                         if (results.errors > 0) {
