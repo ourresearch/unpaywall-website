@@ -5,8 +5,8 @@
             We're no longer creating semi-annual Unpaywall snapshots. But don't worry! You can get all of the data that is in
             Unpaywall (and much more) by downloading the latest snapshot from <a href="https://openalex.org">OpenAlex</a>.
         </p>
-        <p>The OpenAlex snapshot is updated approximately once per month. Instructions on how and where to download the data
-        are <a href="https://developers.openalex.org/download/snapshot-format">here</a>.</p>
+        <p>The free OpenAlex snapshot is released every quarter. Instructions on how and where to download the data
+        are <a href="https://help.openalex.org/access/snapshot/">here</a>.</p>
     </div>
 
 </template>
