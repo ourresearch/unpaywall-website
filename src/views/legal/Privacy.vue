@@ -2,9 +2,9 @@
     <div class="page privacy legal">
 
         <h1>Unpaywall privacy policy</h1>
-        Last Revised: November 5, 2020<br>
+        Last Revised: December 27, 2026<br>
         <br>
-        Unpaywall is a website featuring web-based tools created and maintained by Impactstory, Inc., doing business as OurResearch (the
+        Unpaywall is a website featuring web-based tools created and maintained by ImpactStory, doing business as OurResearch (the
         "<u>Company</u>," "<u>we</u>," "<u>ours</u>," "<u>us</u>"). ImpactStory respects and values your privacy, and we
         are committed to protecting it through our compliance with this privacy policy ("<u>Policy</u>"). This Policy
         describes the types of information we may collect from you when you visit <a href="https://unpaywall.org"
@@ -21,7 +21,7 @@
         <h2>How this Privacy Policy Applies</h2>
 
         This Policy applies to information we collect: (1) on this Site; (2) in any electronic communication between you
-        and the Service; (3) through the API or other web-based tools listed on the Site and maintained by Impactstory,
+        and the Service; (3) through the API or other web-based tools listed on the Site and maintained by ImpactStory,
         and (4) when you interact with our applications (such as our web-browser extension) on third-party websites and
         services.<br><br>
         This Policy does NOT apply to information collected by: (1) us offline or through any other means, including on
@@ -131,7 +131,7 @@
         <h2>How & Why We Use Your Information</h2>
 
         The ways we use and disclose your Personal Information as described in this Policy are necessary for our
-        legitimate business interests or for reasons related to a contract between you and Impactstory. Our legitimate
+        legitimate business interests or for reasons related to a contract between you and ImpactStory. Our legitimate
         business interests include without limitation, facilitating the Service, evaluating and maintaining the
         functionality and security of the Service, developing and offering additional features and services to benefit
         all Users, and for purposes related to furthering the sales and use of our technology and services. <br>
@@ -179,10 +179,10 @@
         Personal Information, cookies, usage data, or any other user browsing data. IP addresses are used only for
         technical purposes like server load-balancing or bug fixing. <br>
         <br>
-        Impactstory may compile information and data in an aggregated form related to the performance, operation, and
+        ImpactStory may compile information and data in an aggregated form related to the performance, operation, and
         use of the Service (collectively, "Data Reports"), and may use such Data Reports for security, statistical, or
         operations analyses, and for research and development purposes. Data Reports shall not incorporate any
-        information in a form that would identify any individual. Impactstory retains all right, title, and interest in
+        information in a form that would identify any individual. ImpactStory retains all right, title, and interest in
         and to the Data Reports, including all associated intellectual property rights.<br>
 
         <h2>How We Disclose Your Information</h2>
@@ -196,7 +196,7 @@
         <br>
         We may also disclose your personal information: (1) to comply with any court order, law, or legal process,
         including to respond to any government or regulatory request; (2) to ensure compliance with our Terms of Service
-        and other agreements, such as billing; and (3) to protect the rights, property, or safety of Impactstory, our
+        and other agreements, such as billing; and (3) to protect the rights, property, or safety of ImpactStory, our
         customers, or others. Except as otherwise stated in this Policy, we do not sell, trade, rent, or otherwise share
         your Personal Information with third parties without your consent. <br>
 
@@ -207,7 +207,7 @@
         security measures including encryption, firewalls and secure socket layer technology. However, these measures do
         not guarantee that your information will not be accessed, disclosed, altered or destroyed by breach of such
         firewalls and secure server software. By using our Service, you acknowledge that you understand and agree to
-        assume these risks, and Impactstory shall not be responsible for the circumvention of any of the Service's
+        assume these risks, and ImpactStory shall not be responsible for the circumvention of any of the Service's
         privacy settings or security measures. If you have a Data Feed subscription with a unique API key we urge you to
         take steps to keep your API key protected from unauthorized use by others. We may store your information for up
         to six months after you stop using the Service, unless you request that we delete your information sooner in
@@ -215,7 +215,7 @@
 
         <h2>Your Rights Related to Your Information</h2>
 
-        Impactstory aims to provide transparency, security, and accessibility when it comes to your personal data. <br>
+        ImpactStory aims to provide transparency, security, and accessibility when it comes to your personal data. <br>
         <br>
         You may request a copy of your personal data from us at any time. If you request a copy of your data, we will
         provide you a copy in a structured, electronic format. <br>
@@ -270,7 +270,7 @@
 
         <h2>International Transfers of Data</h2>
 
-        Impactstory's principal business operations are conducted in the United States, but the Service may be available
+        ImpactStory's principal business operations are conducted in the United States, but the Service may be available
         to users outside the United States. If you are visiting this Site from a country other than the United States,
         your communications with us may result in the transfer of information outside of the country from which are
         reside or use the Service. By visiting the Site, communicating electronically with us, and/or using the Service,
@@ -317,7 +317,7 @@
         an email to <a href="mailto:team@ourresearch.org">team@ourresearch.org</a>. <br>
         <br>
         <b>Our full details are:</b><br>
-        <b>Full name of legal entity: Impactstory, Inc.</b><br>
+        <b>Full name of legal entity: ImpactStory</b><br>
         <b>Individual Contact: Jason Priem or Heather Piwowar</b><br>
         <b>Email address: <a href="mailto:team@ourresearch.org">team@ourresearch.org</a></b><br>
         <b>Postal address: 500 Westover Dr #8234 Sanford, NC 27330-8941</b><br>
